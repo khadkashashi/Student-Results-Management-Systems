@@ -1,0 +1,25 @@
+﻿# Composer dependencies
+/vendor/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.local.php
+
+# Uploaded user files
+/uploads/*
+!/uploads/.gitkeep
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
