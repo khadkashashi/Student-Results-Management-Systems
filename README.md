@@ -53,6 +53,7 @@ The Student Results Management System (SRMS) simplifies academic result manageme
 - Role-based application portals
 
 ## Project Structure
+
 student-results-management-system/
 │
 ├── uploads/
